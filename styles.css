@@ -1,0 +1,382 @@
+/*** VSCodeEDU preview fix 
+
+  When To Modify:
+  - If you change the background color of your webpage, you may need to update this rule too.
+***/
+html {
+    background-color: var(--bg-color);
+}
+
+/*** body ***/
+body {
+    background-color: var(--bg-color); /* see bottom of file for color variables */
+    font-size: 16px;
+    color: var(--text-color);
+    font-family: Tahoma, Arial, sans-serif; /* This tells the browser: "Try to use `Tahoma`, and if you can't find it, use any sans-serif font." */
+    margin: 24px;
+    padding-bottom: 70px;
+}
+
+/*** Text ***/
+h1 {
+    color: var(--club-green);
+}
+
+h2 {
+    color: var(--club-green);
+}
+
+h3 {
+    color: var(--accent-color-medium);
+}
+
+h4 {
+    color: var(--accent-color-dark);
+}
+
+p {
+    line-height: 1.6;
+}
+
+a,
+a * {
+    cursor: pointer;
+}
+
+/*** Buttons ***/
+button {
+    background-color: var(--club-green);    /* button color */
+    color: white;               /* text color */
+    border: none;               /* hides the default border */
+    padding: 10px 16px;          /* space between button's text and edge */
+    border-radius: 5px;         /* curved edges instead of square */
+    cursor: pointer;            /* makes the cursor change when over button */
+}
+
+button:hover {
+    background-color: var(--accent-color-medium);
+}
+
+/*** header ***/
+    /* (.header) Example A: This styles elements with class="header" */
+
+/*** footer ***/
+    /* (.footer) Example B: This styles elements with class="footer" */
+
+/*** Navigation Bar ***/
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    padding: 16px;
+    background-color: var(--club-green);
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: var(--hover-gold);
+    text-decoration: underline;
+}
+
+.navbar a:active {
+    color: orange;
+}
+
+.navbar a,
+.navbar button {
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/*** About Section ***/
+.event-intro {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+/*** Event Schedule ***/
+.activity-title {
+    color: var(--accent-color-medium);
+    margin-bottom: 8px;
+}
+
+/*** Links Section ***/
+.block {
+    text-decoration: none;
+}
+
+
+/*** RSVP Section ***/
+
+.rsvp-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+    padding-bottom: 50px;
+}
+
+.rsvp-para {
+    width: 55%;
+    padding-right: 10px;
+}
+
+.rsvp-participants {
+    width: 45%;
+    padding-right: 10px;
+}
+
+.error {
+    border: 2px solid var(--error-color-border);
+    background-color: var(--error-color);
+    border-style: solid;
+    border-width: 2px;
+}
+
+/*** Animations  ***
+  
+  Purpose:
+  - Add style rules to enable scroll animations for your website
+
+  When To Modify:
+  - [ ] Project 8 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+.revealable {
+  --reveal-distance: 150px;
+
+  scroll-margin-top: 100px;
+  opacity: 0;
+  transition: all 2s ease;
+  position: relative;
+  transform: translateY(150px);
+}
+
+.revealable.active {
+  scroll-margin-top: 100px;
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Reduce Motion */
+.reduce-motion .revealable {
+    opacity: 1;
+    transform: none;
+    transition: none;
+}
+
+/*** Success Modal [PLACEHOLDER] [ADDED IN UNIT 9] ***/
+
+/*** Dark Mode ***/
+.dark-mode {
+    background-color: var(--bg-color-dark-mode);
+    color: var(--text-color-dark-mode);
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode .section-title,
+.dark-mode .club-motto {
+    color: var(--text-color-dark-mode);
+}
+
+.dark-mode .event-intro {
+    color: var(--text-color-dark-mode);
+}
+
+/*** Custom Colors (OPTIONAL) ***/
+:root {
+    /* Light Mode */
+    --bg-color: #f4f7f4;
+    --text-color: #333333;
+
+    /* Dark Mode */
+    --bg-color-dark-mode: #1c2922;
+    --text-color-dark-mode: #ffffff;
+
+    /* Accent Colors */
+    --club-green: #006400;
+    --accent-color-light: #dcebe1;
+    --accent-color-medium: #356859;
+    --accent-color-dark: #24513f;
+    --accent-color-darkest: #163326;
+    --accent-color-green: #28eb76;
+
+    --hover-gold: #ffd700;
+
+    /* Error Colors */
+    --error-color: #f8bbd0;
+    --error-color-border: #e63946;
+}
+
+/*** Club Title ***/
+.club-title {
+    color: var(--club-green);
+    text-align: center;
+    font-size: 36px;
+}
+
+/*** Club Motto ***/
+.club-motto {
+    color: #555555;
+    text-align: center;
+    font-style: italic;
+    font-weight: normal;
+}
+
+/*** Section Headings ***/
+.section-title {
+    color: var(--club-green);
+    border-bottom: 2px solid var(--club-green);
+    padding-bottom: 8px;
+}
+
+/*** Header ***/
+.header-container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 24px;
+}
+
+/*.header-container:hover {
+    background-color: var(--accent-color-light);
+}*/
+
+.header-container:focus-within {
+    border: 2px solid var(--club-green);
+}
+
+/*** Header Logo ***/
+#header-img {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+/*** Responsive Layout ***/
+@media (max-width: 600px) {
+    body {
+        margin: 12px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        padding: 16px;
+    }
+
+    .club-title {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .club-motto {
+        text-align: center;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .footer {
+        padding: 10px 0;
+    }
+
+    .footer a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+}
+
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: var(--club-green);
+    text-align: center;
+    padding: 12px 0;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+.footer a:hover {
+    color: var(--hover-gold);
+    text-decoration: underline;
+}
+
+/*** Success Modal ***/
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2;
+
+    /* Make the modal fill the entire screen */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+
+    /* Darken the background */
+    background-color: rgba(0,0,0,0.4);
+
+    /* Center the modal */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-container {
+    padding: 50px;
+    width: 55%;
+
+    background-color: lightsteelblue;
+    color: black;
+    text-align: center;
+    font-size: 1rem;
+    font-family: monospace;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+/*.modal-item {
+}*/
+
+.modal-item button {
+    background-color: var(--club-green);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-item button:hover {
+    background-color: var(--hover-gold) !important;
+    color: black;
+}

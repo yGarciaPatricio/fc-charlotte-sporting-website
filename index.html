@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="styles.css">
+
+        <title>FC Charlotte Sporting - Official Website | FCC</title>
+        <link rel="icon" href="./img/FC_logo.png">
+    </head>
+    
+    <body>
+    
+        <nav class="navbar">
+            <a href="#about">About</a>
+            <a href="#schedule">Event Schedule</a>
+            <a href="#links">Links</a>
+            
+            <button id="theme-button">
+                Toggle Dark Mode
+            </button>
+
+            <button id="reduce-motion-button" type="button">
+                Reduce Motion: OFF
+            </button>
+        </nav>
+
+        <!-- headings
+
+        Purpose:
+        - Main header section of the webpage
+        - Contains the title, subtitle, image, and key buttons for the webpage
+
+        When To Modify:
+        - [ ] Any time after
+        -->
+
+    <div class="header-container">
+        <img id="header-img" src="./img/FC_logo.png"/>
+        
+        <h1 class="club-title">FC Charlotte Sporting</h1>
+        
+        <h2 class="club-motto">Everything that we achieve is the result of sacrifice and hard work.</h2>
+        
+        <button type="button" onclick="document.getElementById('rsvp').scrollIntoView({behavior: 'smooth'})">
+            Register for the Event
+        </button>
+
+        <button type="button" onclick="document.getElementById('links').scrollIntoView({behavior: 'smooth'})">
+            Explore Club Opportunities
+        </button>
+    </div>
+        
+        <!-- about
+
+        Purpose:
+        - Section for general info about the event
+        - Contains a video, description, and key points about the event
+
+        When To Modify:
+        - [ ] Any time between / after
+        --> 
+        <h2 class="section-title revealable" id="about">About the Event</h2>
+            <p class="event-intro revealable">
+                FC Charlotte Sporting develops the value of excellence through quality, leadership, demands, and talent.
+                Our community soccer event brings together local families, young athletes, coaches, and soccer fans to celebrate the game we love.
+                Attendees can enjoy youth soccer games, connect with local food vendors, meet club representatives, and learn about opportunities to join our club.
+                The challenges are becoming increasingly demanding, and we are constantly striving to improve because we want to continue to set standards in the future.
+            </p>
+
+        <h3 class="revealable">What to Expect</h3>
+            <h4 class="revealable">
+                Together We Play. Together We Grow.
+            </h4>
+        <ul class="revealable">
+            <li> <b>Youth Soccer Games:</b> <i>Watch young athletes showcase their skills, teamwork, and love for the game.</i></li>
+            <li> <b>Community Connections:</b> <i>Meet local families, coaches, players, and FC Charlotte Sporting representatives.</i></li>
+            <li> <b>Club Opportunities:</b> <i>Learn about player development, getting involved, and opportunities to join the club.</i></li>
+        </ul>
+
+        <!-- schedule
+
+        Purpose:
+        - Section for specific info about the event's schedule
+        - Contains images and descriptions of each activity
+
+        When To Modify:
+        - [ ] Any time between / after
+        --> 
+        <h2 class="section-title revealable" id="schedule">Event Schedule</h2>
+
+    <div class="revealable">
+        <img
+            src="./img/FC_firstimage.png"
+            alt="Soccer fans celebrating together at a match."
+            width="350"
+        />
+
+        <h3 class="activity-title">Youth Soccer Games</h3>
+        <p>Young athletes come together to play soccer, develop their skills, and enjoy friendly competition.</p>
+    </div>    
+    
+    <div class="revealable">
+        <img
+            src="./img/FCsecondimage.png"
+            alt="Families and soccer fans gathering for a community soccer celebration."
+            width="350"
+        />
+        
+        <h3 class="activity-title">Community Celebration</h3>
+        <p>Families and soccer fans can connect, enjoy the event, and learn more about FC Charlotte Sporting.</p>
+    </div>
+    
+    <div class="revealable">
+        <img
+            src="./img/FCthirdimage.png"
+            alt="Soccer coaches talking with young players during practice."
+            width="350"
+        />
+
+        <h3 class="activity-title">Meet the coaches</h3>
+        <p>Meet FC Charlotte Sporting coaches, ask questions about player development, and learn more about getting involved with the club.</p>
+    </div>
+
+
+<div id="rsvp">
+    <h2 class="revealable">RSVP</h2>
+    <div class="rsvp-container">
+        <div class="rsvp-para revealable">
+            <p>Join FC Charlotte Sporting for an exciting community soccer event! RSVP today to let us know you're coming. Bring your family, meet fellow soccer fans, and enjoy a day of soccer, teamwork, and community.</p>
+        </div>
+        <div class="rsvp-participants revealable">
+            <p>🎟️ Marcus from Charlotte, NC has RSVP'd.</p>
+            <p>🎟️ Sofia from Huntersville, NC has RSVP'd.</p>
+            <p>🎟️ Daniel from Concord, NC has RSVP'd.</p>
+        </div>
+    </div>
+
+    <!--- Sign RSVP Form --->
+    <div class="form-container revealable">
+        <form id="rsvp-form" title="rsvp-form">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="role">Your Role:</label>
+            <select id="role" name="role" required>
+                <option value="">Select your role</option>
+                <option value="Player">Player</option>
+                <option value="Parent/Guardian">Parent/Guardian</option>
+                <option value="Guest">Guest</option>
+            </select>
+
+        </form>
+        <!-- Submit button -->
+        <button id="rsvp-button">Submit RSVP</button>
+    </div>      
+</div>
+
+
+        <!-- Success Modal -->
+<div id="success-modal" class="modal">
+    <div class="modal-container">
+        <div class="modal-item">
+            <p id="modal-text">Thank you for RSVPing!</p>
+            <button id="close-modal-button" type="button">Close</button>
+        </div>
+        <div class="modal-item">
+            <img id="modal-image" src="./img/FC_logo.png" alt="FC Charlotte Sporting logo" width="150">
+        </div>
+    </div>
+</div>
+
+        <h2 class="revealable" id="links">Links</h2>
+
+        <!-- This <a> block is one link.  Copy and paste all 6 lines to create another link. -->
+        <a class="block revealable" href="https://charlottesocceracademy.com">
+            <article>
+                <h3>Charlotte Soccer Academy</h3>
+                <p>Explore youth soccer programs and opportunities for players in the Charlotte area.</p>
+            </article>
+        </a>
+
+        <a class="block revealable" href="https://www.ussoccer.com">
+            <article>
+                <h3>U.S. Soccer</h3>
+                <p>Learn more about soccer in the United States, including player development and the sport's community.</p>
+            </article>
+        </a>
+
+        <footer class="footer">
+            <a href="https://charlottesocceracademy.com">Charlotte Soccer Academy</a>
+            <a href="https://www.ussoccer.com">U.S. Soccer</a>
+        </footer>
+
+        <script src="index.js"></script>
+    </body>
+</html>
